@@ -1,0 +1,185 @@
+{
+  "node": {
+    "00aa386597a281dc9a24e2167050cf054f0bc0c356": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "collectKeylessMetadata",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "rsc"
+      },
+      "exportedName": "collectKeylessMetadata",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js"
+    },
+    "40c1e927648661b416782c60c50c0ae52c7feaa3e0": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "formatMetadataHeaders",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "rsc"
+      },
+      "exportedName": "formatMetadataHeaders",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js"
+    },
+    "00a20eb0c023bd385feb19996f1bf6069d5e2a382a": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "createOrReadKeylessAction",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "createOrReadKeylessAction",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+    },
+    "00b262ec3b8494c3aaed38eefe4dee589fe513e8ae": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteKeylessAction",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "deleteKeylessAction",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+    },
+    "00b61ca02123b426c98bf88f999bb40520b5934de1": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "detectKeylessEnvDriftAction",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "detectKeylessEnvDriftAction",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+    },
+    "404f57e5f233a627256379f9018fdab90c35735c09": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "syncKeylessConfigAction",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "syncKeylessConfigAction",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js"
+    },
+    "009de77478eba8bce3c11be16e4160ab91436ab40d": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "disableDraftMode",
+          "filename": "app/actions/disableDraftMode.ts"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "disableDraftMode",
+      "filename": "app/actions/disableDraftMode.ts"
+    },
+    "00ba2ca9befeea23067a41f1ea69b6d834acc14901": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "invalidateCacheAction",
+          "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "invalidateCacheAction",
+      "filename": "node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js"
+    },
+    "40bc3a1d502fa4dd070332e5650043250763ef5f5a": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "revalidateSyncTags",
+          "filename": "node_modules/next-sanity/dist/live/server-actions/index.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "revalidateSyncTags",
+      "filename": "node_modules/next-sanity/dist/live/server-actions/index.js"
+    },
+    "0034c82b190765fe0231a34c04e03383df30caac16": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "revalidateRootLayout",
+          "filename": "node_modules/next-sanity/dist/visual-editing/server-actions/index.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "revalidateRootLayout",
+      "filename": "node_modules/next-sanity/dist/visual-editing/server-actions/index.js"
+    },
+    "40d15dd70f7ddbbb6e9b658e5545b42e3f97eaaf3d": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "setPerspectiveCookie",
+          "filename": "node_modules/next-sanity/dist/live/server-actions/index.js"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "setPerspectiveCookie",
+      "filename": "node_modules/next-sanity/dist/live/server-actions/index.js"
+    },
+    "40748bdf9a12645e0e69cf59a7df2e0508c085f9c7": {
+      "workers": {
+        "app/(portfolio)/page": {
+          "moduleId": "[project]/.next-internal/server/app/(portfolio)/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@clerk/nextjs/dist/esm/server/keyless-custom-headers.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/keyless-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE2 => \"[project]/app/actions/disableDraftMode.ts [app-rsc] (ecmascript)\", ACTIONS_MODULE3 => \"[project]/node_modules/@clerk/nextjs/dist/esm/app-router/server-actions.js [app-rsc] (ecmascript)\", ACTIONS_MODULE4 => \"[project]/node_modules/next-sanity/dist/live/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE5 => \"[project]/node_modules/next-sanity/dist/visual-editing/server-actions/index.js [app-rsc] (ecmascript)\", ACTIONS_MODULE6 => \"[project]/app/actions/submit-contact-form.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "submitContactForm",
+          "filename": "app/actions/submit-contact-form.ts"
+        }
+      },
+      "layer": {
+        "app/(portfolio)/page": "action-browser"
+      },
+      "exportedName": "submitContactForm",
+      "filename": "app/actions/submit-contact-form.ts"
+    }
+  },
+  "edge": {}
+}

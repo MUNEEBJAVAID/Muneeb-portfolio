@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Star/muneeb-portfolio/app/%28sanity%29/studio/%5B%5B...tool%5D%5D/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport type React from \"react\";\n\n\nexport const metadata: Metadata = {\n  title: \"Muneeb's Portfolio Studio\",\n  description: \"Manage content for Muneeb's portfolio website\",\n};\n\nconst Layout: React.FC<{ children: React.ReactNode }> = (props) => {\n  return (\n    <html lang=\"en\">\n      <body>\n        {props.children}\n\n      </body>\n    </html>\n  );\n};\n\nexport default Layout;\n"],"names":[],"mappings":";;;;;;;;AAIO,MAAM,WAAqB;IAChC,OAAO;IACP,aAAa;AACf;AAEA,MAAM,SAAkD,CAAC;IACvD,qBACE,8OAAC;QAAK,MAAK;kBACT,cAAA,8OAAC;sBACE,MAAM,QAAQ;;;;;;;;;;;AAKvB;uCAEe"}},
+    {"offset": {"line": 37, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Star/muneeb-portfolio/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
